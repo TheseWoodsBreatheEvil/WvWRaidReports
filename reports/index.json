@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261201-121229-qxxl",
+      "title": "Nallusion, The Developër",
+      "commanders": [
+        "Nallusion",
+        "The Developër"
+      ],
+      "guild": {
+        "id": "23B352FB-9C18-EF11-81A9-8FB5CFBE7766",
+        "name": "Defîance",
+        "tag": "DEFI"
+      },
+      "dateStart": "2026-12-01T01:12:29.000Z",
+      "dateEnd": "2026-12-01T01:54:47.463Z",
+      "dateLabel": "01/12/2026, 12:12:29 - 01/12/2026, 12:54:47",
+      "url": "https://TheseWoodsBreatheEvil.github.io/WvWRaidReports/?report=20261201-121229-qxxl",
+      "publishedBy": "TheseWoodsBreatheEvil",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261126-203356-a6ik",
       "title": "Âltyr, Leo Alistair, Leo Altyr",
       "commanders": [
