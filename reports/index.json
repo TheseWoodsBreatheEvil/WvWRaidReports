@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261209-002253-svzy",
+      "title": "The Bloöp",
+      "commanders": [
+        "The Bloöp"
+      ],
+      "guild": {
+        "id": "FE69A624-2F37-F111-BB22-12396678E461",
+        "name": "Kopi Siew",
+        "tag": "DIE"
+      },
+      "dateStart": "2026-12-08T13:22:53.000Z",
+      "dateEnd": "2026-12-08T14:40:50.906Z",
+      "dateLabel": "09/12/2026, 00:22:53 - 09/12/2026, 01:40:50",
+      "url": "https://TheseWoodsBreatheEvil.github.io/WvWRaidReports/?report=20261209-002253-svzy",
+      "publishedBy": "TheseWoodsBreatheEvil",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261206-200615-rktc",
       "title": "Leo Alistair",
       "commanders": [
