@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261215-201354-a31j",
+      "title": "Leo Alistair",
+      "commanders": [
+        "Leo Alistair"
+      ],
+      "guild": {
+        "id": "149BDE3E-32A2-EA11-81AA-A77AA130EAB8",
+        "name": "Resistànce",
+        "tag": "RE"
+      },
+      "dateStart": "2026-12-15T09:13:54.000Z",
+      "dateEnd": "2026-12-15T10:19:25.604Z",
+      "dateLabel": "15/12/2026, 20:13:54 - 15/12/2026, 21:19:25",
+      "url": "https://TheseWoodsBreatheEvil.github.io/WvWRaidReports/?report=20261215-201354-a31j",
+      "publishedBy": "TheseWoodsBreatheEvil",
+      "summary": {
+        "borderlandsPct": 0.4,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 10,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261213-201112-ivg7",
       "title": "Leo Alistair",
       "commanders": [
