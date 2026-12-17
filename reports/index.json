@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-204546-4nu6",
+      "title": "Leo Alistair",
+      "commanders": [
+        "Leo Alistair"
+      ],
+      "guild": {
+        "id": "149BDE3E-32A2-EA11-81AA-A77AA130EAB8",
+        "name": "Resistànce",
+        "tag": "RE"
+      },
+      "dateStart": "2026-12-17T09:45:46.000Z",
+      "dateEnd": "2026-12-17T10:44:07.081Z",
+      "dateLabel": "17/12/2026, 20:45:46 - 17/12/2026, 21:44:07",
+      "url": "https://TheseWoodsBreatheEvil.github.io/WvWRaidReports/?report=20261217-204546-4nu6",
+      "publishedBy": "TheseWoodsBreatheEvil",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 15,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261215-201354-a31j",
       "title": "Leo Alistair",
       "commanders": [
