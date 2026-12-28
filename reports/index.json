@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261227-140311-dtc3",
+      "title": "Prez Ashtonn",
+      "commanders": [
+        "Prez Ashtonn"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-27T03:03:11.000Z",
+      "dateEnd": "2026-12-27T03:39:34.880Z",
+      "dateLabel": "27/12/2026, 14:03:11 - 27/12/2026, 14:39:34",
+      "url": "https://thesewoodsbreatheevil.github.io/WvWRaidReports/?report=20261227-140311-dtc3",
+      "publishedBy": "TheseWoodsBreatheEvil",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 10,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 44,
+        "avgEnemySize": 49
+      }
+    },
+    {
       "id": "20261228-085349-8n76",
       "title": "Tilted Illusion",
       "commanders": [
