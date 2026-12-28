@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261228-085349-8n76",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-27T21:53:49.000Z",
+      "dateEnd": "2026-12-27T23:32:35.000Z",
+      "dateLabel": "28/12/2026, 08:53:49 - 28/12/2026, 10:32:35",
+      "url": "https://thesewoodsbreatheevil.github.io/WvWRaidReports/?report=20261228-085349-8n76",
+      "publishedBy": "TheseWoodsBreatheEvil",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 54
+      }
+    },
     {
       "id": "20261222-202837-qf9d",
       "title": "Leo Alistair",
